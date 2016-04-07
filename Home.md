@@ -2,6 +2,9 @@
 **トライトレイン** は、カードメイク・デッキビルドに焦点を当てたオリジナル・カードゲームです。
 (**TriTrain** is an original card game, which focuses on card making and deck building.)
 
+* 初心者の方は、[ゲームの流れ](ゲームの流れ(Outline)) から読むのがおすすめです。(We recommend new players to read [Outline](ゲームの流れ(Outline)) first.)
+
+## コンセプト
 ### メタゲームこそゲーム
 **トライトレイン** のメインゲームは **全自動** であり、プレイヤーに介入の余地はありません。
 
