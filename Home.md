@@ -3,7 +3,7 @@
 (**TriTrain** is an original card game, which focuses on card making and deck building.)
 
 ## 索引
-* 初心者の方には [ゲームの流れ](ゲームの流れ(Outline)) がおすすめです。(We recommend new players to read [Outline](ゲームの流れ(Outline)) first.)
+* 初心者の方には **[ゲームの流れ](ゲームの流れ(Outline))** がおすすめです。(We recommend new players to read **[Outline](ゲームの流れ(Outline))** first.)
 * [ゲームのダウンロードはこちら。(Click this to download the game client.)](https://github.com/vain0/tritrain_fs/releases/latest)
 
 ## コンセプト
