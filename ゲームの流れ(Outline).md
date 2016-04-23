@@ -13,7 +13,7 @@ However, there's only poor CUI client.
 So you should understand how to play before playing.
 In this section, we'll explain it in writing concisely.)
 
-### カード
+### カード(Cards)
 **トライトレイン** はカードゲームと謳うだけあり、互いのプレイヤーが用意したカードがゲームの主役となります。
 (Because **TriTrain is a card game, cards are the leading part of the game.)
 
@@ -29,7 +29,7 @@ Creatures, which spontaneously take actions, have three numeric statuses.)
 行動については後ほど、「行動フェイズ」の節で解説します。
 (We will explain about "actions" in the Action Phase section below.)
 
-### 盤面
+### 盤面(Boards)
 クリーチャーたちが激戦を繰り広げることになる主戦場、「盤面」について紹介します。
 (Next, let's see boards, where creatures fight.)
 
@@ -53,7 +53,7 @@ It's an important position where the creature on it bears the brunt of the comba
 Call the other two vertices of the triangle respectively "left wing" and "right wing" in anti-clockwise.
 "Backward" is the generic term of the two vertices.)
 
-### デッキ
+### デッキ(Decks)
 **トライトレイン** でいう「デッキ」には2つの意味があります。
 (The term "deck" has two meanings in **TriTrain**.)
 
@@ -76,7 +76,7 @@ Well' explain this more when explaining how to build decks.)
 Magic; the Gathering でいうところのライブラリーにあたります。
 ゲームの開始と同時に、1つ目の意味でのデッキが、そのまま2つ目の意味でのデッキになる、という言い方をすれば興味深く感じるかもしれません。
 
-### ターン
+### ターン(Turns)
 **トライトレイン** のゲームはターン制です。
 1ターンの流れは単純で、次のようになります。
 (**TriTrai**'s game is turn-based.
@@ -102,7 +102,7 @@ Then, the Summon Phase.)
 (What if your board is empty but your deck contains no cards?
 As we said at the beginning, unfortunately you lose the game.)
 
-#### ????フェイズ
+#### ????フェイズ(???? Phase)
 おっと、この隠されたフェイズについては、実際にゲームを遊んだときのお楽しみです。
 (You will see that the secret phase is when you play the game.)
 
