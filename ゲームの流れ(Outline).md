@@ -15,7 +15,7 @@ In this section, we'll explain it in writing concisely.)
 
 ### カード(Cards)
 **トライトレイン** はカードゲームと謳うだけあり、互いのプレイヤーが用意したカードがゲームの主役となります。
-(Because **TriTrain is a card game, cards are the leading part of the game.)
+(Because **TriTrain** is a card game, cards are the leading part of the game.)
 
 1枚のカードは、1体のクリーチャー(生物)を表します。
 クリーチャーは次の3つの数値的ステータスを持ち、自発的に行動を起こす存在です。
