@@ -70,7 +70,7 @@ Ah, yes, it's no use to discuss terminology, so back to explanation.)
 これについては、デッキ作りの話をする際にとっておきましょう。
 (A deck of **TriTrain** consists of exactly seven cards.
 The most important point here is that players may choose the order of their deck.
-Well' explain this more when explaining how to build decks.)
+We'll explain this more when explaining how to build decks.)
 
 2つ目の「デッキ」は、ゲーム中にカードが(裏向きで)積まれる場所です。
 Magic: the Gathering でいうところのライブラリーにあたります。
