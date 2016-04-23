@@ -123,7 +123,7 @@ As the names describes, creatures take their forward action when it's on forward
 詳しくは [プリセット](プリセット(Preset)) を御覧ください。
 (The kinds of actions are various.
 One to deal damage to opponent's creatures in order to kill them, one to change creature's ATs and AGs, and so on.
-See [効果](効果(Effects)) and [Preset](プリセット(Preset)) for details.)
+See [Effects](効果(Effects)) and [Preset](プリセット(Preset)) for details.)
 
 #### 回転フェイズ(Rotate Phase)
 行動フェイズでは、クリーチャーが死亡することがあります。
