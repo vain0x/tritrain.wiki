@@ -79,7 +79,7 @@ Magic; the Gathering でいうところのライブラリーにあたります�
 ### ターン(Turns)
 **トライトレイン** のゲームはターン制です。
 1ターンの流れは単純で、次のようになります。
-(**TriTrai**'s game is turn-based.
+(**TriTrain**'s game is turn-based.
 The flow of a turn is:)
 
 0. 召喚フェイズ(Summon Phase)
@@ -156,9 +156,9 @@ To deal with it, the game ends in a draw at the end of the 20th turn.)
 
 ## 継続(Continuation)
 まだ解説していないこともいろいろありますが、以上のことを把握しておけばひとまず大丈夫でしょう。
-(Althouhg there are many things we haven't explained yet, it's okay to know only these things for the beginners.)
+(Although there are many things we haven't explained yet, it's okay to know only these things for the beginners.)
 
 さて、あなたが次にやるべきことは、あなただけのカードとデッキを作ること、ですね。
 そのためには、[カードとデッキの制作](カードとデッキの制作(Making_cards_and_decks)) をぜひご一読ください。
-(Now what you want to do next is... tomake your cards and decks, no?
+(Now what you want to do next is... to make your cards and decks, no?
 Please read [Making cards and decks](カードとデッキの制作(Making_cards_and_decks).)
