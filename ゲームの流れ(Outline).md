@@ -73,8 +73,11 @@ The most important point here is that players may choose the order of their deck
 Well' explain this more when explaining how to build decks.)
 
 2つ目の「デッキ」は、ゲーム中にカードが(裏向きで)積まれる場所です。
-Magic; the Gathering でいうところのライブラリーにあたります。
+Magic: the Gathering でいうところのライブラリーにあたります。
 ゲームの開始と同時に、1つ目の意味でのデッキが、そのまま2つ目の意味でのデッキになる、という言い方をすれば興味深く感じるかもしれません。
+(A deck of the second meaning is the area in game where cards are stack faced down.
+In *Magic: the Gathering*, it's called a "library".
+It's maybe interesting that a deck of the first meaning becomes a deck of the second meaning as the game begins.)
 
 ### ターン(Turns)
 **トライトレイン** のゲームはターン制です。
@@ -110,7 +113,7 @@ As we said at the beginning, unfortunately you lose the game.)
 **トライトレイン** のメインとなるフェイズです。
 このフェイズでは、盤面に出ているクリーチャー (最大6体) が、AG (素早さ) の高い順に1回ずつ「行動」を起こします。
 (This is the main phase of the game.
-In this phase, each creature on the board takes an action in descending order of AGs (agilities).)
+In this phase, each of creatures on the board (up to six) takes an action in descending order of AGs (agilities).)
 
 クリーチャーは基本的に2種類の行動を持ちます。「 **前列行動** 」と「 **後列行動** 」です。
 その名の通り、前列行動は「クリーチャーが前列にいる起こす行動」であり、後列行動は「クリーチャーが後列にいるときに起こす行動」となります。
@@ -119,8 +122,8 @@ As the names describes, creatures take their forward action when it's on forward
 
 行動にはいろいろあります。
 相手のクリーチャーにダメージを与えて HP を減らし、死亡させようとするもの。
-あるいは逆に、味方のクリーチャーの HP を回復させるもの。
-詳しくは [プリセット](プリセット(Preset)) を御覧ください。
+あるいは、クリーチャーの AT や AG を変化させるもの、などなど。
+詳しくは [効果](効果(Effects)) と [プリセット](プリセット(Preset)) をご覧ください。
 (The kinds of actions are various.
 One to deal damage to opponent's creatures in order to kill them, one to change creature's ATs and AGs, and so on.
 See [Effects](効果(Effects)) and [Preset](プリセット(Preset)) for details.)
@@ -161,4 +164,4 @@ To deal with it, the game ends in a draw at the end of the 20th turn.)
 さて、あなたが次にやるべきことは、あなただけのカードとデッキを作ること、ですね。
 そのためには、[カードとデッキの制作](カードとデッキの制作(Making_cards_and_decks)) をぜひご一読ください。
 (Now what you want to do next is... to make your cards and decks, no?
-Please read [Making cards and decks](カードとデッキの制作(Making_cards_and_decks).)
+Please read [Making cards and decks](カードとデッキの制作(Making_cards_and_decks)).)
