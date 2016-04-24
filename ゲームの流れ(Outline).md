@@ -149,7 +149,7 @@ Finally, creatures will be made to stand on a forward vertex and die because of 
 #### ターン経過フェイズ(Pass Phase)
 これは読んで字のごとく、ターンの経過を表すフェイズです。
 例えば「2ターンの間、～という効果を得る。」といった効果の経過ターン数が更新されたりします。
-(This is the phase to pass the turn, as its name describes.
+(This is the phase to pass the turn, as the name describes.
 For example, effects like "A creature gains an effect for two turns." update their count of past turns.)
 
 ちなみに、 **トライトレイン** は仕様上、完全にゲームがループすることがあります。
