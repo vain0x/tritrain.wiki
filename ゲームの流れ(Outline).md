@@ -3,7 +3,7 @@
 (Of course, to *enjoy thinking*.)
 
 ルール的にいえば、あなたのカードを巧みに用いて **対戦相手のクリーチャーを全滅させる** ことが勝利条件になります。
-(To say in terms of rules, to *destroy all opponents'* creatures is the win condition.)
+(To say in terms of rules, to *destroy all opponents' creatures* is the win condition.)
 
 ## ゲームの要素(Elements of the Game)
 もし **トライトレイン** に美麗なGUIクライアントが存在していれば、「百聞は一見にしかず」という手法もありえたのですが、残念ながら ~~まだ~~ 貧弱なCUIクライアントしか存在しません。
@@ -76,8 +76,8 @@ We'll explain this more when explaining how to build decks.)
 Magic: the Gathering でいうところのライブラリーにあたります。
 ゲームの開始と同時に、1つ目の意味でのデッキが、そのまま2つ目の意味でのデッキになる、という言い方をすれば興味深く感じるかもしれません。
 (A deck of the second meaning is the area in game where cards are stack faced down.
-In *Magic: the Gathering*, it's called a "library".
-It's maybe interesting that a deck of the first meaning becomes a deck of the second meaning as the game begins.)
+In Magic: the Gathering, it's called a "library".
+It maybe sounds interesting that a deck of the first meaning becomes a deck of the second meaning as the game begins.)
 
 ### ターン(Turns)
 **トライトレイン** のゲームはターン制です。
@@ -117,7 +117,7 @@ In this phase, each of creatures on the board (up to six) takes an action in des
 
 クリーチャーは基本的に2種類の行動を持ちます。「 **前列行動** 」と「 **後列行動** 」です。
 その名の通り、前列行動は「クリーチャーが前列にいる起こす行動」であり、後列行動は「クリーチャーが後列にいるときに起こす行動」となります。
-(Creatures basically have two types of actions: Forward actions and backward actions.
+(Creatures basically have two types of actions: *Forward actions* and *backward actions*.
 As the names describes, creatures take their forward action when it's on forward and take their backward action on backward.)
 
 行動にはいろいろあります。
@@ -149,8 +149,8 @@ Finally, creatures will be made to stand on a forward vertex and die because of 
 #### ターン経過フェイズ(Pass Phase)
 これは読んで字のごとく、ターンの経過を表すフェイズです。
 例えば「2ターンの間、～という効果を得る。」といった効果の経過ターン数が更新されたりします。
-(This is the phase to pass the turn, as you know.
-For example, effects like "gain an effect in two turns." update their count of past turns.)
+(This is the phase to pass the turn, as its name describes.
+For example, effects like "A creature gains an effect for two turns." update their count of past turns.)
 
 ちなみに、 **トライトレイン** は仕様上、完全にゲームがループすることがあります。
 そのような場合に対処するため、20ターン目が終了した時点で、ゲームは引き分けになります。
